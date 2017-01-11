@@ -15,3 +15,5 @@
 **Product Management**: This one is definitely debatable, but those who understand the product are the ones who will know what metrics are the most important. There are tons of numbers one can A/B test, so product-oriented data scientist will pick the right metrics to experiment with. Know what these terms mean: Usability Testing, Wireframing, Retention and Conversion Rates, Traffic Analysis, Customer Feedback, Internal Logs, A/B Testing.
 
 In each field, I mentioned few buzzwords you should know about. There are tons of websites you could use, so I recommend using these 7 branches as a roadmap to guide yourself.
+
+[https://www.quora.com/To-be-a-data-scientist-in-a-tech-company-Google-Microsoft-Facebook-etc-how-well-do-I-need-to-know-machine-learning-algorithms](https://www.quora.com/To-be-a-data-scientist-in-a-tech-company-Google-Microsoft-Facebook-etc-how-well-do-I-need-to-know-machine-learning-algorithms)
